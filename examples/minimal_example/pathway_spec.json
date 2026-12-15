@@ -1,0 +1,28 @@
+{
+  "_synthetic_demo_notice": "Synthetic interface demonstration only; not an official test case.",
+  "case_id": "Z03-SYNTHETIC-DEMO",
+  "title": "Synthetic EGF–PI3K–AKT–FOXO3 Signaling Pathway (Demo Only)",
+  "sources": [
+    {"id": "demo_note", "file": "pathway_note.txt", "locator": "lines 1-6"}
+  ],
+  "entities": [
+    {"id": "EGF", "label": "EGF", "type": "small_molecule", "compartment": "extracellular", "source_ref": "demo_note", "locator": "line 2"},
+    {"id": "EGFR", "label": "EGFR", "type": "receptor", "compartment": "plasma_membrane", "canonical_id": "HGNC:3236", "ptm": "Tyr1068-P", "data_value": 1.2, "source_ref": "demo_note", "locator": "line 2"},
+    {"id": "PI3K", "label": "PI3K", "type": "complex", "compartment": "cytoplasm", "data_value": 1.4, "source_ref": "demo_note", "locator": "line 3"},
+    {"id": "PTEN", "label": "PTEN", "type": "protein", "compartment": "cytoplasm", "data_value": -0.9, "source_ref": "demo_note", "locator": "line 4"},
+    {"id": "AKT1", "label": "AKT1", "type": "protein", "compartment": "cytoplasm", "ptm": "Ser473-P", "data_value": 1.6, "source_ref": "demo_note", "locator": "line 3"},
+    {"id": "FOXO3", "label": "FOXO3", "type": "protein", "compartment": "nucleus", "source_ref": "demo_note", "locator": "line 4"},
+    {"id": "SOD2", "label": "SOD2", "type": "gene", "compartment": "nucleus", "source_ref": "demo_note", "locator": "line 5"},
+    {"id": "Survival", "label": "Cell Survival", "type": "process", "compartment": "nucleus", "source_ref": "demo_note", "locator": "line 5"}
+  ],
+  "interactions": [
+    {"id": "egf_egfr", "source": "EGF", "target": "EGFR", "type": "binding", "confidence": 0.95, "source_ref": "demo_note", "locator": "line 2"},
+    {"id": "egfr_pi3k", "source": "EGFR", "target": "PI3K", "type": "activation", "confidence": 0.95, "source_ref": "demo_note", "locator": "line 3"},
+    {"id": "pten_pi3k", "source": "PTEN", "target": "PI3K", "type": "inhibition", "confidence": 0.9, "source_ref": "demo_note", "locator": "line 4"},
+    {"id": "pi3k_akt", "source": "PI3K", "target": "AKT1", "type": "phosphorylation", "confidence": 0.95, "source_ref": "demo_note", "locator": "line 3"},
+    {"id": "akt_foxo3", "source": "AKT1", "target": "FOXO3", "type": "inhibition", "confidence": 0.9, "source_ref": "demo_note", "locator": "line 4"},
+    {"id": "foxo3_sod2", "source": "FOXO3", "target": "SOD2", "type": "transcription", "confidence": 0.85, "source_ref": "demo_note", "locator": "line 5"},
+    {"id": "akt_survival", "source": "AKT1", "target": "Survival", "type": "activation", "confidence": 0.9, "source_ref": "demo_note", "locator": "line 5"},
+    {"id": "akt_egfr_fb", "source": "AKT1", "target": "EGFR", "type": "inhibition", "feedback": true, "confidence": 0.65, "label": "feedback", "source_ref": "demo_note", "locator": "line 5"}
+  ]
+}

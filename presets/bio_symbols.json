@@ -1,0 +1,160 @@
+{
+  "schema_version": "z03-bio-symbols/v1",
+  "compartments_order": [
+    "extracellular",
+    "plasma_membrane",
+    "cytoplasm",
+    "organelle",
+    "mitochondria",
+    "nucleus"
+  ],
+  "compartments": {
+    "extracellular": {
+      "label": "Extracellular Space",
+      "fill": "#F8FAFC",
+      "stroke": "#CBD5E1",
+      "dash": "4,3"
+    },
+    "plasma_membrane": {
+      "label": "Plasma Membrane",
+      "fill": "#FEF3C7",
+      "stroke": "#D97706",
+      "band_height": 42
+    },
+    "cytoplasm": {
+      "label": "Cytoplasm",
+      "fill": "#F0F9FF",
+      "stroke": "#93C5FD",
+      "dash": ""
+    },
+    "organelle": {
+      "label": "ER / Organelle",
+      "fill": "#ECFDF5",
+      "stroke": "#6EE7B7",
+      "dash": "5,2"
+    },
+    "mitochondria": {
+      "label": "Mitochondria",
+      "fill": "#FFF1F2",
+      "stroke": "#FDA4AF",
+      "dash": ""
+    },
+    "nucleus": {
+      "label": "Nucleus",
+      "fill": "#F5F3FF",
+      "stroke": "#A78BFA",
+      "dash": "6,3"
+    }
+  },
+  "entity_types": {
+    "gene": {
+      "shape": "rect_italic",
+      "default_fill": "#E0E7FF",
+      "stroke": "#3730A3",
+      "font_style": "italic",
+      "description": "Gene locus / mRNA / DNA element (italicized per HGNC/MGI)"
+    },
+    "protein": {
+      "shape": "pill",
+      "default_fill": "#DBEAFE",
+      "stroke": "#1D4ED8",
+      "font_style": "normal",
+      "description": "Protein / enzyme / kinase (upright text)"
+    },
+    "receptor": {
+      "shape": "transmembrane",
+      "default_fill": "#FDE68A",
+      "stroke": "#B45309",
+      "font_style": "normal",
+      "description": "Transmembrane receptor spanning plasma membrane"
+    },
+    "complex": {
+      "shape": "double_pill",
+      "default_fill": "#D1FAE5",
+      "stroke": "#047857",
+      "font_style": "normal",
+      "description": "Multiprotein complex (double border)"
+    },
+    "small_molecule": {
+      "shape": "diamond",
+      "default_fill": "#FCE7F3",
+      "stroke": "#BE185D",
+      "font_style": "normal",
+      "description": "Metabolite / ligand / ion / second messenger"
+    },
+    "process": {
+      "shape": "hex_banner",
+      "default_fill": "#F3F4F6",
+      "stroke": "#374151",
+      "font_style": "normal",
+      "description": "Cellular phenotype / biological outcome"
+    },
+    "cell": {
+      "shape": "ellipse",
+      "default_fill": "#E0F2FE",
+      "stroke": "#0369A1",
+      "font_style": "normal",
+      "description": "Cell type or vesicle"
+    }
+  },
+  "interaction_types": {
+    "activation": {
+      "stroke": "#0072B2",
+      "dash": "",
+      "marker_end": "url(#marker-activation)",
+      "label": "Activation / Promotion"
+    },
+    "inhibition": {
+      "stroke": "#D55E00",
+      "dash": "",
+      "marker_end": "url(#marker-inhibition)",
+      "label": "Inhibition / Repression"
+    },
+    "phosphorylation": {
+      "stroke": "#0072B2",
+      "dash": "",
+      "marker_end": "url(#marker-activation)",
+      "badge": "P",
+      "label": "Phosphorylation (PTM)"
+    },
+    "ubiquitination": {
+      "stroke": "#CC79A7",
+      "dash": "",
+      "marker_end": "url(#marker-activation)",
+      "badge": "Ub",
+      "label": "Ubiquitination (PTM)"
+    },
+    "binding": {
+      "stroke": "#009E73",
+      "dash": "",
+      "marker_end": "url(#marker-binding)",
+      "marker_start": "url(#marker-binding)",
+      "label": "Physical Binding / Complexation"
+    },
+    "translocation": {
+      "stroke": "#4B5563",
+      "dash": "6,3",
+      "marker_end": "url(#marker-translocation)",
+      "label": "Subcellular Translocation"
+    },
+    "transcription": {
+      "stroke": "#6D28D9",
+      "dash": "",
+      "marker_end": "url(#marker-activation)",
+      "badge": "TX",
+      "label": "Transcriptional Regulation"
+    },
+    "uncertain": {
+      "stroke": "#6B7280",
+      "dash": "3,3",
+      "marker_end": "url(#marker-uncertain)",
+      "badge": "?",
+      "label": "Hypothesized / Uncertain Link"
+    }
+  },
+  "expression_ramp": [
+    {"min": -999.0, "max": -0.5, "fill": "#56B4E9", "label": "Downregulated (< -0.5)"},
+    {"min": -0.5, "max": 0.5, "fill": "#E5E7EB", "label": "Unchanged (-0.5 to 0.5)"},
+    {"min": 0.5, "max": 999.0, "fill": "#E69F00", "label": "Upregulated (> 0.5)"}
+  ]
+}

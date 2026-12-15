@@ -1,0 +1,5 @@
+Synthetic demo pathway note (not an official case):
+Ligand EGF in extracellular space binds transmembrane receptor EGFR at the plasma membrane.
+EGFR activates cytoplasmic kinase PI3K (confidence 0.95), which phosphorylates AKT1 (data_value +1.6).
+AKT1 suppresses nuclear transcription factor FOXO3 (inhibition T-bar), while PTEN inhibits PI3K signaling (data_value -0.9).
+FOXO3 activates stress-response gene SOD2 transcription in the nucleus, and AKT1 exerts feedback modulation.
